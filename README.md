@@ -1,5 +1,7 @@
 # OpenFable
 
+<img src="https://raw.githubusercontent.com/OpenCoven/.github/93d44fab673718401cf8374d1a579813c163db1b/profile/assets/readme-kit/fieldwork.svg" width="100%" alt="" />
+
 **A Coven-flavored Recurrent-Depth Transformer for narrative reasoning, character consistency, and long-form story coherence.**
 
 ---
